@@ -1,0 +1,13 @@
+{
+  "name": "healthcare-ai-simple",
+  "version": "1.0.0",
+  "description": "Lightweight AI for healthcare with Hugging Face",
+  "main": "simple-ai-analyzer.js",
+  "scripts": {
+    "test": "node simple-ai-analyzer.js"
+  },
+  "dependencies": {
+    "@huggingface/inference": "^2.6.4",
+    "dotenv": "^16.3.1"
+  }
+}
